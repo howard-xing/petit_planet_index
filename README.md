@@ -6,9 +6,9 @@
 
 ## 在线访问与本地使用
 
-- **在线页面（GitHub Pages）**：[https://howard-xing.github.io/petit_planet_index/](https://howard-xing.github.io/petit_planet_index/)（开启 GitHub Pages 后即可直接访问；根目录 `index.html` 会自动跳转至 `petit_planet_index_V1.0.0.html`）
+- **在线页面（GitHub Pages）**：[https://howard-xing.github.io/petit_planet_index/](https://howard-xing.github.io/petit_planet_index/)（开启 GitHub Pages 后即可直接访问；根目录 `index.html` 会自动跳转至 `petit_planet_index_V1_0_0.html`）
 - **仓库地址**：[https://github.com/howard-xing/petit_planet_index](https://github.com/howard-xing/petit_planet_index)
-- **本地离线使用**：下载本仓库内的 `petit_planet_index_V1.0.0.html`，直接用任意现代浏览器双击打开即可运行，无需联网或安装依赖。
+- **本地离线使用**：下载本仓库内的 `petit_planet_index_V1_0_0.html`，直接用任意现代浏览器双击打开即可运行，无需联网或安装依赖。
 
 ## 功能概要
 

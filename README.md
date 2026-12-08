@@ -1,14 +1,14 @@
 # 星布谷地 · 公测生物图鉴对照表（纯文字版）
 
-当前版本：`v1.0.0`
+当前版本：`V1.0.0`
 
 一个用于对照《星布谷地》公测游戏内生物图鉴的纯文字交互查询页，按游戏内分组与每行 6 列格位排版，方便按季节、时段、天气与出没地快速排查尚未收集的生物。
 
 ## 在线访问与本地使用
 
-- **在线页面（GitHub Pages）**：[https://howard-xing.github.io/petit_planet_index/](https://howard-xing.github.io/petit_planet_index/)（开启 GitHub Pages 后即可直接访问；根目录 `index.html` 会自动跳转至 `petit_planet_index.html`）
+- **在线页面（GitHub Pages）**：[https://howard-xing.github.io/petit_planet_index/](https://howard-xing.github.io/petit_planet_index/)（开启 GitHub Pages 后即可直接访问；根目录 `index.html` 会自动跳转至 `petit_planet_index_V1.0.0.html`）
 - **仓库地址**：[https://github.com/howard-xing/petit_planet_index](https://github.com/howard-xing/petit_planet_index)
-- **本地离线使用**：下载本仓库内的 `petit_planet_index.html`，直接用任意现代浏览器双击打开即可运行，无需联网或安装依赖。
+- **本地离线使用**：下载本仓库内的 `petit_planet_index_V1.0.0.html`，直接用任意现代浏览器双击打开即可运行，无需联网或安装依赖。
 
 ## 功能概要
 
@@ -35,7 +35,7 @@
 
 如果在使用过程中发现某些生物的格位顺序、名称或出现条件与游戏内不一致，欢迎在仓库的 [Issues 页面](https://github.com/howard-xing/petit_planet_index/issues) 提交反馈，建议附上：
 
-1. 页面当前版本号（例如 `v1.0.0`）
+1. 页面当前版本号（例如 `V1.0.0`）
 2. 所属大类、分组名称及具体格位（第 X 行第 Y 列）
 3. 对应的游戏内截图或文字说明
 
